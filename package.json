@@ -37,7 +37,7 @@
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "playwright": "^1.65.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "rails-vite-plugin": "^0.4.0",
     "size-limit": "^14.3.0",
