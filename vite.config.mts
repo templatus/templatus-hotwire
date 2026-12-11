@@ -36,7 +36,7 @@ export default defineConfig({
     },
   },
   server: {
-    port: 3036,
+    port: 4000 + Number(process.env.DEV_PORT_OFFSET ?? 0),
     hmr: {
       // Caddy terminates TLS in front of the Vite dev server, see Caddyfile
       host: 'vite.templatus.localhost',

@@ -4,10 +4,10 @@
 
 # Main Rails application
 https://templatus.localhost {
-	reverse_proxy localhost:3001
+	reverse_proxy localhost:{$RAILS_PORT:3000}
 }
 
 # Vite dev server for HMR
 https://vite.templatus.localhost {
-	reverse_proxy localhost:3036
+	reverse_proxy localhost:{$VITE_PORT:4000}
 }

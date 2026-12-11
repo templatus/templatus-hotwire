@@ -1,5 +1,5 @@
-caddy: caddy run --config Caddyfile
-web: bin/rails server -p 3001
+caddy: bin/caddy
+web: bin/rails server -p $((3000 + DEV_PORT_OFFSET))
 vite: bunx vite
 worker: bundle exec sidekiq
 browser: bin/open && while true; do sleep 60; done

@@ -18,8 +18,9 @@ end
 env = env_from_file(File.expand_path('../.env.development', __dir__))
 protocol = env['FORCE_SSL'] == 'false' ? 'http' : 'https'
 
-# Set the application URL
-url = "#{protocol}://#{env.fetch('APP_HOST', 'localhost:3000')}"
+# Set the application URL. Rails listens on 3000 + DEV_PORT_OFFSET.
+rails_port = Integer(ENV.fetch('DEV_PORT_OFFSET', '0'), 10) + 3000
+url = "#{protocol}://#{env.fetch('APP_HOST', "localhost:#{rails_port}")}"
 
 # Check if server responds successfully
 def server_ready?(uri)

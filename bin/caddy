@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# Starts Caddy for development. Rails listens on 3000 + DEV_PORT_OFFSET,
+# Vite on 4000 + DEV_PORT_OFFSET.
+#
+# A shared Caddy can serve several local apps at the same time. Its
+# configuration is the file Caddyfile in the Caddy config directory, and it
+# imports sites/*. If that file exists, this app writes its sites there with
+# the ports filled in. Then it reloads the shared Caddy, or starts it if
+# port 443 is free.
+set -euo pipefail
+
+rails_port=$((3000 + ${DEV_PORT_OFFSET:-0}))
+vite_port=$((4000 + ${DEV_PORT_OFFSET:-0}))
+
+port_443_taken() {
+  lsof -nP -iTCP:443 -sTCP:LISTEN >/dev/null 2>&1
+}
+
+config_dir=$(caddy environ | sed -n 's/^caddy.AppConfigDir=//p')
+shared="$config_dir/Caddyfile"
+
+if [ -f "$shared" ]; then
+  mkdir -p "$config_dir/sites"
+  # The patterns match the placeholders {$RAILS_PORT:…} and {$VITE_PORT:…}.
+  # shellcheck disable=SC2016
+  sed -e 's/{\$RAILS_PORT[^}]*}/'"$rails_port"'/g' \
+    -e 's/{\$VITE_PORT[^}]*}/'"$vite_port"'/g' \
+    Caddyfile >"$config_dir/sites/$(basename "$PWD").caddy"
+
+  if port_443_taken; then
+    caddy reload --config "$shared"
+    echo "Port 443 is taken, this app uses the shared Caddy"
+    exec tail -f /dev/null
+  fi
+
+  exec caddy run --config "$shared"
+fi
+
+if port_443_taken; then
+  echo "Port 443 is taken, this app uses the Caddy that runs there"
+  exec tail -f /dev/null
+fi
+
+export RAILS_PORT=$rails_port VITE_PORT=$vite_port
+exec caddy run --config Caddyfile
