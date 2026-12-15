@@ -33,7 +33,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/rails__actioncable": "^8.0.3",
     "daisyui": "^5.8.3",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "playwright": "^1.66.0",
