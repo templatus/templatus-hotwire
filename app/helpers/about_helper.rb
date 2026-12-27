@@ -115,17 +115,17 @@ module AboutHelper # rubocop:disable Metrics/ModuleLength
       slogan: 'Developer happiness',
       items: [
         {
-          name: 'Prettier',
-          href: 'https://prettier.io/',
+          name: 'Bun',
+          href: 'https://bun.com/',
           description:
-            'Auto-formatting JavaScript, TypeScript and CSS in Visual Studio Code',
+            'Package manager, type checker, linter and formatter for JavaScript and TypeScript, all in one tool.',
         },
         {
           name: 'Herb',
           gem: 'herb',
           href: 'https://herb-tools.dev/',
           description:
-            'HTML-aware ERB parser, linter and formatter. Sorts Tailwind classes inside ERB, where Prettier cannot ' \
+            'HTML-aware ERB parser, linter and formatter. Sorts Tailwind classes inside ERB, where Bun cannot ' \
             'reach them.',
         },
         {
@@ -152,12 +152,6 @@ module AboutHelper # rubocop:disable Metrics/ModuleLength
           gem: 'rubocop',
           href: 'https://rubocop.org/',
           description: 'The Ruby Linter/Formatter that Serves and Protects',
-        },
-        {
-          name: 'ESLint',
-          href: 'https://eslint.org/',
-          description:
-            'ESLint statically analyzes your code to quickly find problems',
         },
         {
           name: 'GitHub Actions',

@@ -1,9 +1,6 @@
 .byebug_history
 .dockerignore
 .env*
-.eslintignore
-.eslintrc.js
-.eslintcache
 .git
 .github
 .gitignore
@@ -11,8 +8,6 @@
 .rspec
 .rubocop.yml
 .vscode
-.prettierignore
-.prettierrc.json
 docs
 coverage
 **/*.DS_Store

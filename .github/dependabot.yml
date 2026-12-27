@@ -77,7 +77,6 @@ updates:
           - '@tailwindcss/*'
           - 'tailwindcss'
           - 'daisyui'
-          - 'prettier-plugin-tailwindcss'
       herb:
         patterns:
           - '@herb-tools/*'
@@ -89,12 +88,6 @@ updates:
       hotwired:
         patterns:
           - '@hotwired/*'
-      eslint:
-        patterns:
-          - 'eslint'
-          - 'eslint-*'
-          - '@eslint/*'
-          - 'typescript-eslint'
 
   - package-ecosystem: 'github-actions'
     directory: '/'

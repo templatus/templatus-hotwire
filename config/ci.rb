@@ -5,8 +5,9 @@ CI.run do
 
   step 'Style: Ruby', 'bin/rubocop'
   step 'Style: ERB', 'bun run erb:check'
+  step 'Style: Formatting', 'bun run format:check'
   step 'Style: JavaScript', 'bun run lint'
-  step 'Style: TypeScript', 'bun run tsc'
+  step 'Style: TypeScript', 'bun run check'
   step 'Style: Shell', "shellcheck $(git ls-files '*.sh')"
 
   step 'Lint: ERB', 'bin/herb lint'

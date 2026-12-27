@@ -3,3 +3,21 @@
 # three days ago, leaving time for malicious releases to be caught and yanked.
 # Matches the cooldown Dependabot applies to the bun ecosystem.
 minimumReleaseAge = 259200 # seconds (3 days)
+
+[lint]
+# Type-aware rules see floating promises and misused async handlers, which is
+# the bug class Stimulus controllers actually run into.
+typeAware = true
+# Some of the recommended rules only warn, and a warning must fail too.
+maxWarnings = 0
+# CI installs the gems in vendor/.
+ignorePatterns = ["public/", "vendor/"]
+
+[lint.rules]
+"@typescript-eslint/no-unused-vars" = ["error", { argsIgnorePattern = "^_" }]
+
+[fmt]
+singleQuote = true
+# Sorts the `@apply` lists in the CSS. Herb sorts the classes in the templates.
+sortTailwindcss = true
+ignorePatterns = ["public/", "vendor/"]

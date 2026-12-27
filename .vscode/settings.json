@@ -1,6 +1,4 @@
 {
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "editor.formatOnSave": true,
   "editor.tabSize": 2,
 
   "files.trimTrailingWhitespace": true,
@@ -16,8 +14,6 @@
     "**/node_modules": true
   },
 
-  "eslint.validate": ["javascript", "typescript"],
-
   "ruby.lint": {
     "rubocop": {
       "forceExclusion": true
@@ -31,12 +27,15 @@
   "rubyLsp.formatter": "rubocop",
 
   "[shellscript]": {
-    "editor.defaultFormatter": "foxundermoon.shell-format"
+    "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.formatOnSave": true
   },
   "[ignore]": {
-    "editor.defaultFormatter": "foxundermoon.shell-format"
+    "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.formatOnSave": true
   },
   "[dotenv]": {
-    "editor.defaultFormatter": "foxundermoon.shell-format"
+    "editor.defaultFormatter": "foxundermoon.shell-format",
+    "editor.formatOnSave": true
   }
 }

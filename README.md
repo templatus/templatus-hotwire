@@ -34,14 +34,14 @@ There are two sister repositories:
 - [daisyUI 5](https://daisyui.com/) for semantic component classes and a themeable color system (custom light and dark theme, switchable between light/dark/system)
 - [Lucide](https://lucide.dev/) icons via [Iconify](https://iconify.design/) for Tailwind, rendered as CSS masks (no runtime JS, CSS is emitted only for the icons actually used)
 - [Vite](https://vitejs.dev/) for bundling JavaScript and CSS with Hot Module Replacement (HMR) in development
-- [Bun](https://bun.sh/) as package manager for JavaScript dependencies
+- [Bun](https://bun.sh/) as package manager, type checker, linter and formatter for JavaScript and TypeScript
 
 ### Development
 
 - [Caddy](https://caddyserver.com/) for automatic HTTPS on `.localhost` domains in development
 - [Overmind](https://github.com/DarthSim/overmind) for starting up the application locally (Procfile handling like Foreman)
 - [dotenv](https://github.com/bkeepers/dotenv) to load environment variables from .env into ENV
-- [Prettier](https://prettier.io/) for auto-formatting JavaScript, TypeScript and CSS in Visual Studio Code
+- [`bun fmt`](https://bun.com/docs/format) for formatting JavaScript, TypeScript, CSS and more
 - [Herb](https://herb-tools.dev/) for linting and formatting ERB templates, including Tailwind class sorting
 - [Ruby LSP](https://github.com/Shopify/ruby-lsp) with RuboCop for auto-formatting Ruby code in Visual Studio Code
 - [Lookbook](https://github.com/allmarkedup/lookbook) as development UI for ViewComponent
@@ -51,7 +51,7 @@ There are two sister repositories:
 ### Linting and testing
 
 - [RuboCop](https://rubocop.org/) for Ruby static code analysis
-- [ESLint](https://eslint.org/) for JavaScript static code analysis
+- [`bun lint`](https://bun.com/docs/lint) for JavaScript and TypeScript static code analysis
 - [ShellCheck](https://www.shellcheck.net/) for linting shell scripts
 - [Brakeman](https://brakemanscanner.org/) for static security analysis of Rails code
 - [bundler-audit](https://github.com/rubysec/bundler-audit) and `bun audit` for checking dependencies against known vulnerabilities
@@ -219,16 +219,12 @@ RuboCop:
 bin/rubocop
 ```
 
-ESLint:
+JavaScript and TypeScript (linting, type checking and formatting with Bun):
 
 ```
 bun run lint
-```
-
-TypeScript:
-
-```
-bun run tsc
+bun run check
+bun run format:check   # or `bun run format` to fix
 ```
 
 ERB (linting, formatting and validation with Herb):

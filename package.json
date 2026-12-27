@@ -4,10 +4,10 @@
   "scripts": {
     "erb:format": "herb-format .",
     "erb:check": "herb-format --check .",
-    "lint": "eslint --cache .",
-    "format": "prettier . --write --plugin=prettier-plugin-tailwindcss",
-    "format:check": "prettier . --check --plugin=prettier-plugin-tailwindcss",
-    "tsc": "tsc --noEmit",
+    "lint": "bun lint",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
+    "check": "bun check",
     "size": "bun run size-limit"
   },
   "dependencies": {
@@ -24,7 +24,6 @@
   },
   "version": "0.1.0",
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@herb-tools/formatter": "^0.11.3",
     "@herb-tools/linter": "^0.11.3",
     "@iconify-json/lucide": "^1.2.169",
@@ -33,17 +32,10 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/rails__actioncable": "^8.0.3",
     "daisyui": "^5.8.3",
-    "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-prettier": "^5.5.7",
     "playwright": "^1.66.1",
-    "prettier": "^3.10.3",
-    "prettier-plugin-tailwindcss": "^0.8.1",
     "rails-vite-plugin": "^0.4.0",
     "size-limit": "^14.3.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.77.0",
     "vite": "^8.4.6",
     "vite-plugin-compression2": "^2.5.4"
   },
@@ -58,6 +50,6 @@
     }
   ],
   "engines": {
-    "bun": "1.3.x"
+    "bun": "1.5.x"
   }
 }

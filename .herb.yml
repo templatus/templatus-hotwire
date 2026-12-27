@@ -14,7 +14,7 @@ formatter:
   rewriter:
     # Sorts Tailwind/daisyUI classes into the canonical order. This is why Herb
     # is here at all: the classes live in ERB and in helper strings, where
-    # prettier-plugin-tailwindcss cannot reach them (it has no ERB parser).
+    # `bun fmt` cannot reach them (it does not format ERB).
     pre:
       - tailwind-class-sorter
     post: []
