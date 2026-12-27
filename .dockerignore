@@ -7,7 +7,6 @@
 .gitattributes
 .rspec
 .rubocop.yml
-.vscode
 docs
 coverage
 **/*.DS_Store

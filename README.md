@@ -43,7 +43,6 @@ There are two sister repositories:
 - [dotenv](https://github.com/bkeepers/dotenv) to load environment variables from .env into ENV
 - [`bun fmt`](https://bun.com/docs/format) for formatting JavaScript, TypeScript, CSS and more
 - [Herb](https://herb-tools.dev/) for linting and formatting ERB templates, including Tailwind class sorting
-- [Ruby LSP](https://github.com/Shopify/ruby-lsp) with RuboCop for auto-formatting Ruby code in Visual Studio Code
 - [Lookbook](https://github.com/allmarkedup/lookbook) as development UI for ViewComponent
 - [annotaterb](https://github.com/drwl/annotaterb) for annotating models and routes
 - Live reloading
