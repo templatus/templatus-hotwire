@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/interdiscipline/lockup.git
-  revision: 72624656305e9c5f37aabd713ea8dfdab372f3d6
+  revision: 8031fc685c1a09258d15e1e0b225bf5d8a2c5e12
   specs:
     lockup (1.7.1)
       rails (>= 3)
@@ -487,7 +487,7 @@ GEM
       nokogiri (~> 1.8)
     yaml (0.4.0)
     yard (0.9.49)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   aarch64-linux
