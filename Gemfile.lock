@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/interdiscipline/lockup.git
-  revision: 72624656305e9c5f37aabd713ea8dfdab372f3d6
+  revision: 8031fc685c1a09258d15e1e0b225bf5d8a2c5e12
   specs:
     lockup (1.7.1)
       rails (>= 3)
