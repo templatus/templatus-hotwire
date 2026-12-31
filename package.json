@@ -24,8 +24,8 @@
   },
   "version": "0.1.0",
   "devDependencies": {
-    "@herb-tools/formatter": "^0.11.3",
-    "@herb-tools/linter": "^0.11.3",
+    "@herb-tools/formatter": "^0.12.0",
+    "@herb-tools/linter": "^0.12.0",
     "@iconify-json/lucide": "^1.2.169",
     "@iconify/tailwind4": "^1.2.3",
     "@size-limit/file": "^14.3.0",
